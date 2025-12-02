@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">NFC Reader</string>
+    <string name="scan_instruction">Tap an NFC tag to read data</string>
+</resources>
